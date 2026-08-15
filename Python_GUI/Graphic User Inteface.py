@@ -5,8 +5,6 @@ import serial.tools.list_ports
 import time
 from PIL import Image, ImageEnhance
 
-# --- IMAGE SETUP ---
-BG_IMAGE_PATH = "bg.jpg"  # <-- PUT YOUR CUSTOM PHOTO NAME HERE
 
 # --- Initialize Modern Monochrome Glass Theme ---
 ctk.set_appearance_mode("dark")  
