@@ -1,18 +1,17 @@
-# ESP-NOW Enabled 5-DOF Robotic Manipulator with Teleoperation Glove with a custom GUI
+#  5-DOF Robotic Manipulator with a custom GUI
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Hardware](https://img.shields.io/badge/Hardware-ESP32%20%7C%20MG995-orange)
 ![Protocol](https://img.shields.io/badge/Protocol-ESP--NOW-success)
 
-> **[Insert a high-quality GIF or Photo of the arm mimicking your hand movements here]**
+
 
 ## Project Overview
-This repository contains the hardware designs, microcontroller firmware, and software GUI for a custom 5-Degree of Freedom (DOF) robotic manipulator arm. The system features low-latency wireless teleoperation achieved through a custom wearable sensor glove communicating via the ESP-NOW protocol. 
+This repository contains the hardware designs, microcontroller firmware, and software GUI for a custom 5-Degree of Freedom (DOF) robotic manipulator arm. The system features 
 
 A dedicated desktop GUI provides real-time system monitoring, sensor feedback visualization, and manual override controls.
 
 ## Key Features
-* **Low-Latency Teleoperation:** Utilizes the ESP-NOW protocol for direct, router-less communication between the sensor glove and the robotic arm, ensuring near-instantaneous response times.
 * **5-DOF Kinematics:** Fully articulated 360-degree base and arm structure for complex spatial manipulation.
 * **Custom Control Dashboard:** A dedicated Graphical User Interface (GUI) for real-time telemetry, calibration, and system diagnostics.
 
@@ -24,15 +23,9 @@ A dedicated desktop GUI provides real-time system monitoring, sensor feedback vi
 * **Structure:** Custom 3D-printed chassis and 360-degree rotating base (designed in SolidWorks)
 * **Power Supply:** Created a custom 6 V 10 A suppply using 2 3.4V 10A rechargeable LIPO cells , 2S BMS Module ,LM2596 Buck converter , PCA9685 Servo driver
 
-### 2. The Teleoperation Glove
-* **Microcontroller:** ESP8266 (Transmitter)
-* **Sensors:**  MPU6050 IMU Gyro/acceleration sensor
-* **Power:** 5V powerbank and a switch.
 
 ## Software Architecture
 
-### Communication Protocol (ESP-NOW)
-ESP-NOW was selected over standard Wi-Fi or Bluetooth due to its peer-to-peer MAC address pairing. This bypasses the need for a local network router, vastly reducing latency and making the system highly portable for field demonstrations.
 
 ### GUI Control Center
 * **Framework:** [Insert your GUI framework, e.g., Python Tkinter / PyQt5]
@@ -40,10 +33,9 @@ ESP-NOW was selected over standard Wi-Fi or Bluetooth due to its peer-to-peer MA
 
 ###  Repository Structure
 ```text
-├── 3D_Models/               # .stl files and SolidWorks parts for the arm structure
-├── Code_Transmitter_Glove/  # ESP32 C++ code for reading glove sensors and sending data
-├── Code_Receiver_Arm/       # ESP32 C++ code for receiving data and driving MG995 servos
-├── GUI_Dashboard/           # Python scripts for the desktop interface
+├── 3D_Model/   
+├── Control_using_PCA9685_MC/    # C++ code for the PCA9685 Motor COntroller
+├── Python_GUI/           # Python scripts for the desktop interface
 ├── Schematics/              # Circuit diagrams and wiring guides
 └── README.md                # Project documentation
 ```
@@ -59,21 +51,16 @@ ESP-NOW was selected over standard Wi-Fi or Bluetooth due to its peer-to-peer MA
  #1. Clone the repository:
 git clone [https://github.com/christy101git/esp-now-5dof-manipulator.git](https://github.com/christy101git/esp-now-5dof-manipulator.git)
 
- #2. Pairing the ESP32 and ESP8266:
-    
- * Open the Code_Transmitter_Glove sketch.
- * Modify the target MAC Address variable to match your Arm's ESP32 MAC address.
- * Flash the code to the Glove ESP8266.
 
 ## Flashing the Arm:
 
- * Open the Code_Receiver_Arm sketch and flash it to the Arm ESP32.
+ * Open the Control_using_PCA9685_MC sketch and flash it to the Arm ESP32.
 
 ## Running the GUI:
 
- * Navigate to the GUI_Dashboard folder.
+ * Navigate to the Python_GUI folder.
 
- * Run the control script: python main_gui.py
+ * Run the control script: Graphic User Interface.py
 
 ## Challenges & Solutions
 
@@ -83,9 +70,9 @@ git clone [https://github.com/christy101git/esp-now-5dof-manipulator.git](https:
 # Author
  **Christy Roy**
 
- * Portfolio: christy101git.github.io/portfolio
+ * Portfolio: christy-roy-tech.github.io/portfolio
 
- * LinkedIn: www.linkedin.com/in/christy-roy-robotics
+ * LinkedIn: www.linkedin.com/in/christy-roy-tech
  
 #  License
 
