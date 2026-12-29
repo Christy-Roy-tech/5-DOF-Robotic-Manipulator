@@ -1,4 +1,5 @@
 #  5-DOF Robotic Manipulator with a custom GUI
+<img width="1448" height="1086" alt="WhatsApp Image 2026-12-21 at 4 56 04 PM" src="https://github.com/user-attachments/assets/a919eca4-3641-44ba-a928-ac191ace13cf" />
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Hardware](https://img.shields.io/badge/Hardware-ESP32%20%7C%20MG995-orange)
